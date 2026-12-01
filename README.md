@@ -1,1 +1,5 @@
-# meu-primeiro-repositorio1dsakldjajdkasda
+meu-primeiro-repositório
+
+Este projeto esta sendo feito para aprendermos git 
+===
+
